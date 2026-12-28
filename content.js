@@ -5,7 +5,7 @@ const departments = [
     image: "departments-classroom.webp",
     brief: "走进社区和学校，和小朋友一起探索自然。",
     tagline: "从孩子们的一句“为什么”开始",
-    story: "一片落叶能做什么？一张纸还能再用几次？我们带着身边的小物件走进社区和学校，和小朋友一起观察、动手、找答案。",
+    story: "饮料盒能跑多远？小鸟的翅膀怎么画？我们把环保课带进社区和学校，陪小朋友拼出纸盒小车，对照图卡画小鸟，再一起展示亲手做的小花盆。",
     action: "走进课堂", section: "一堂环保课", task: "选择一件小物品，看看如何用它上一堂环保课。", activity: "课堂小实验",
     steps: [
       ["纸盒还能做什么？", "喝完饮料，空盒子会去哪儿？跟着志愿者看看，怎样把纸盒变成一辆小车。"],
@@ -102,12 +102,20 @@ const departments = [
 // 每个部门独立的活动相册。focus 指定缩略图的取景位置，放大后始终显示完整照片。
 const departmentAlbums = {
   classroom: [
-    { src: "photos-cart-lesson.webp", title: "纸盒小车开课啦", alt: "红马甲志愿者在屏幕旁讲解纸盒小车的做法，前排的小朋友手里拿着饮料盒", step: 1 },
-    { src: "photos-cart-body.webp", title: "用饮料盒搭车身", alt: "小朋友把两个大小不同的黄色饮料盒拼在一起，搭出小车的轮廓", focus: "50% 58%", portrait: true, step: 2 },
-    { src: "photos-cart-wheels.webp", title: "瓶盖变车轮", alt: "两枚红色瓶盖串成一对车轮，旁边的小手正在折粉色彩纸", focus: "50% 14%", portrait: true, step: 3 },
-    { src: "photos-cart-workshop.webp", title: "给小车穿上新衣", alt: "小朋友用紫色彩纸包裹车身，桌子另一边摆着装好车轮的纸盒小车", focus: "50% 60%", portrait: true },
-    { src: "photos-talk.webp", title: "社区里的环保课堂", alt: "志愿者借助屏幕上的图片，给小朋友讲解环保知识" },
-    { src: "photos-community.webp", title: "走进飞天路社区", alt: "志愿者们在飞天路社区门前合影" }
+    { src: "photos-cart-lesson.webp", theme: "创意手工", title: "纸盒小车开课啦", alt: "红马甲志愿者在屏幕旁讲解纸盒小车的做法，前排的小朋友手里拿着饮料盒", step: 1 },
+    { src: "photos-class-birds.webp", theme: "创意手工", title: "彩笔下的小鸟", alt: "小朋友对照桌上的鸟类图卡，用彩笔在透明片上描画小鸟", portrait: true, focus: "50% 27%" },
+    { src: "photos-class-board.webp", theme: "课堂互动", title: "一起画满黑板", alt: "几位小朋友站在西电的讲台前，用彩色粉笔在黑板上一起画画", focus: "46% 15%" },
+    { src: "photos-cart-body.webp", theme: "创意手工", title: "用饮料盒搭车身", alt: "小朋友把两个大小不同的黄色饮料盒拼在一起，搭出小车的轮廓", focus: "50% 58%", portrait: true, step: 2 },
+    { src: "photos-class-audience.webp", theme: "社区时光", title: "社区课堂开讲了", alt: "投影仪亮起来，前排的孩子和后排的大人一起望向讲台", focus: "41% 34%" },
+    { src: "photos-class-experiment.webp", theme: "课堂互动", title: "围在桌边做实验", alt: "志愿者陪着孩子们做小实验，大家凑近观察纸杯和托盘里的材料", portrait: true, focus: "50% 75%" },
+    { src: "photos-class-outdoors.webp", theme: "社区时光", title: "户外羽毛球时间", alt: "小朋友拿起球拍，在社区空地上打羽毛球，志愿者在一旁观看", focus: "67% 57%" },
+    { src: "photos-cart-wheels.webp", theme: "创意手工", title: "瓶盖变车轮", alt: "两枚红色瓶盖串成一对车轮，旁边的小手正在折粉色彩纸", focus: "50% 14%", portrait: true, step: 3 },
+    { src: "photos-class-answer.webp", theme: "课堂互动", title: "我有一个想法", alt: "教室里，一位小朋友站起来发言，身旁的同学转身倾听", focus: "45% 61%" },
+    { src: "photos-class-display.webp", theme: "社区时光", title: "举起我的作品", alt: "小朋友双手举起写了字、贴有白色圆点的透明片，展示自己的作品", focus: "50% 58%" },
+    { src: "photos-cart-workshop.webp", theme: "创意手工", title: "给小车穿上新衣", alt: "小朋友用紫色彩纸包裹车身，桌子另一边摆着装好车轮的纸盒小车", focus: "50% 60%", portrait: true },
+    { src: "photos-talk.webp", theme: "课堂互动", title: "社区里的环保课堂", alt: "志愿者借助屏幕上的图片，给小朋友讲解环保知识" },
+    { src: "photos-class-flowers.webp", theme: "创意手工", title: "捧着小花盆合个影", alt: "孩子们捧着自己装饰的花盆，枝条上点缀着五颜六色的小花", focus: "50% 30%" },
+    { src: "photos-community.webp", theme: "社区时光", title: "走进飞天路社区", alt: "志愿者们在飞天路社区门前合影" }
   ],
   qinling: [],
   river: [],

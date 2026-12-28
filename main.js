@@ -203,17 +203,13 @@ function snapshot(album, i, className) {
   return button;
 }
 
-function setupAlbum() {
-  const grid = $(".album-grid");
-  const display = createReel(grid, $(".album-filters"));
-  const all = [...gallery, teamPhoto];
-  const category = photo => photo.category || "团队日常";
-  const categories = ["全部", ...new Set(gallery.map(category))];
-  const filters = $(".album-filters");
+function setupPhotoFilters(grid, filters, photos, category, fullAlbum = photos) {
+  const display = createReel(grid, filters);
+  const categories = ["全部", ...new Set(photos.map(category))];
 
   function select(name) {
-    const entries = name === "全部" ? gallery : gallery.filter(photo => category(photo) === name);
-    const group = name === "全部" ? all : entries;
+    const entries = name === "全部" ? photos : photos.filter(photo => category(photo) === name);
+    const group = name === "全部" ? fullAlbum : entries;
     for (const option of filters.children) option.setAttribute("aria-pressed", option.dataset.category === name);
     display(entries, group);
   }
@@ -227,6 +223,13 @@ function setupAlbum() {
   }
   filters.hidden = categories.length < 3;
   select("全部");
+  return select;
+}
+
+function setupAlbum() {
+  const all = [...gallery, teamPhoto];
+  const select = setupPhotoFilters($(".album-grid"), $("#album .album-filters"), gallery,
+    photo => photo.category || "团队日常", all);
   $(".team-photo img").src = teamPhoto.src;
   $(".team-photo img").alt = teamPhoto.alt;
   $(".team-photo").addEventListener("click", () => openPhoto(all, gallery.length));
@@ -317,8 +320,16 @@ function wireDepartment(page) {
     $(".local-album", page).hidden = false;
     $(".album-link", page).hidden = false;
     $(".feature-link", page).hidden = true;
-    const display = createReel($(".local-images", page));
-    display(photos);
+    const grid = $(".local-images", page);
+    if (photos.some(photo => photo.theme)) {
+      const filters = document.createElement("div");
+      filters.className = "album-filters";
+      filters.setAttribute("role", "group");
+      filters.setAttribute("aria-label", "按活动主题查看" + item.name + "照片");
+      setupPhotoFilters(grid, filters, photos, photo => photo.theme || "其他活动");
+    } else {
+      createReel(grid)(photos);
+    }
     const steps = $$(".track li > div", page);
     photos.forEach(({step}, i) => {
       if (step && steps[step - 1]) steps[step - 1].prepend(snapshot(photos, i, "step-photo"));
