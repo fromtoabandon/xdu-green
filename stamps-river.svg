@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="乐水行" stroke-linecap="round" stroke-linejoin="round">
+  <title>乐水行</title>
+  <defs><clipPath id="round"><circle cx="80" cy="80" r="66.1"/></clipPath></defs>
+  <circle cx="80" cy="80" r="77.3" fill="#fff9e6" stroke="#176088" stroke-width="3.8"/>
+  <circle cx="80" cy="80" r="72.2" fill="none" stroke="#176088" stroke-width="2.4" stroke-dasharray=".3 5.1"/>
+  <circle cx="80" cy="80" r="67.1" fill="none" stroke="#176088" stroke-width="2"/>
+  <g clip-path="url(#round)">
+    <circle cx="98" cy="42" r="17" fill="#efac35"/>
+    <path fill="#bde5e5" d="M15 45q15-4 30 4t32 2q35 8 78-12v56H6Z"/>
+    <path fill="#52b7c2" d="M8 61q16-8 35-1t31 3q21-3 35-2t40-9v43H8Z"/>
+    <path fill="none" stroke="#fff9e6" stroke-width="2.6" d="M18 70h17m87-3h13M23 57h5m100-4h8"/>
+    <path fill="#176088" d="M7 80q12-12 26-5t25 0q11-6 25 0t25 0q11-6 25 0t23 0v17H7Z"/>
+    <path fill="none" stroke="#fff9e6" stroke-width="3" d="M10 85q11-9 24-3t24 0q12-6 25 0t25 0q11-6 25 0t23 0"/>
+    <path fill="none" stroke="#52b7c2" stroke-width="3.5" d="M18 94q9-7 19-2t21 0q12-6 25 0t25 0q11-6 21 0t17 0"/>
+    <path stroke="#176088" stroke-width="2.7" d="m59 61-29 3m28-1-23 5"/>
+    <path fill="#fff9e6" stroke="#176088" stroke-width="2.5" d="M68 56Q83 41 76 24q20 11 12 34Z"/>
+    <path fill="#fff9e6" stroke="#176088" stroke-width="2.7" d="M49 63q11-1 18-7Q48 51 45 28l10 8-2-10 9 8 1-10q18 13 20 31 4 0 10-9 7-12 18-3l3 5q-8-2-12 3-13 23-36 16Z"/>
+    <path fill="#efac35" stroke="#176088" stroke-width="1.7" d="m111 43 18 6-17-1Z"/>
+    <circle cx="106" cy="43.7" r="1.65" fill="#176088"/>
+    <path fill="none" stroke="#52b7c2" stroke-width="2.2" d="M55 43q6 7 15 9m-8-12 10 8m-4-12 7 8"/>
+    <path fill="#efac35" d="m35 38 1.5 5 5 1.5-5 1.5-1.5 5-1.5-5-5-1.5 5-1.5Zm84 43 1.8 6 6 1.8-6 1.8-1.8 6-1.8-6-6-1.8 6-1.8Z"/>
+  </g>
+  <!-- 乐水行 -->
+  <g fill="none" stroke="#176088" stroke-linejoin="round" stroke-linecap="butt" stroke-width="2.55">
+    <path transform="translate(55.0 114.3) rotate(12.0) scale(0.95) translate(-12 -12)" d="M20 2L5 4L3 11H22M12 6V21Q12 23 7 22M7 14Q5 18 1 21M17 14L23 21"/>
+    <path transform="translate(80.0 118.0) rotate(0.0) scale(0.95) translate(-12 -12)" d="M2 8H9Q7.5 16 1 20M12 1V21Q12 23 7 22M12 5Q15 16 23 20M22 5Q19 9 15 11"/>
+    <path transform="translate(105.0 114.3) rotate(-12.0) scale(0.95) translate(-12 -12)" d="M8 1Q6 5 1 7M9 7Q6 12 1 15M6 11V23M12 4H22M10 10H23M19 10V21Q19 23 14 22"/>
+  </g>
+  <path fill="#efac35" d="m80 131 1.9 3.9 4.4.6-3.2 3 .8 4.4-3.9-2.1-3.9 2.1.8-4.4-3.2-3 4.4-.6Z"/>
+  <path fill="#176088" d="M70 136q-12-1-24-9 10 9 24 12Zm20 0q12-1 24-9-10 9-24 12Z"/>
+</svg>

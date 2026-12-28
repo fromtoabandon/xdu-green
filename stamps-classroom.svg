@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="环境教育" stroke-linecap="round" stroke-linejoin="round">
+  <title>环境教育</title>
+  <defs><clipPath id="round"><circle cx="80" cy="80" r="66.1"/></clipPath></defs>
+  <circle cx="80" cy="80" r="77.3" fill="#faf8df" stroke="#386731" stroke-width="3.8"/>
+  <circle cx="80" cy="80" r="72.2" fill="none" stroke="#386731" stroke-width="2.4" stroke-dasharray=".3 5.1"/>
+  <circle cx="80" cy="80" r="67.1" fill="none" stroke="#386731" stroke-width="2"/>
+  <g clip-path="url(#round)">
+    <path fill="#dceab3" d="M7 68Q29 45 45 57T87 63Q121 33 150 55V85Q111 94 84 95L8 85Z"/>
+    <path fill="#efac35" d="m46 35 2 6 6 2-6 2-2 6-2-6-6-2 6-2Zm68 5 2 7 7 2-7 2-2 7-2-7-7-2 7-2Z"/>
+    <path fill="none" stroke="#efac35" stroke-width="2.8" d="m74 30-2-6m7 6 1-8m5 10 4-6"/>
+    <path fill="#85b84f" stroke="#386731" stroke-width="2.8" d="M79 61Q75 39 50 38q3 24 29 23ZM81 51Q77 31 109 29q-4 23-28 22Z"/>
+    <path fill="none" stroke="#386731" stroke-width="3.3" d="M80 78Q76 47 98 37M79 63Q74 52 61 46"/>
+    <path fill="#386731" d="M28 64q31-5 52 9 21-14 52-9v29q-30-3-45 6-7 5-14 0-15-9-45-6Z"/>
+    <path fill="#efac35" stroke="#386731" stroke-width="2.6" d="M33 61q24-5 47 11 23-16 47-11v27q-30-2-47 9-17-11-47-9Z"/>
+    <path fill="#fff9e6" stroke="#386731" stroke-width="3" d="M39 55q24 1 41 16 17-15 41-16v28q-24 0-41 12-17-12-41-12ZM80 71v24"/>
+    <path fill="none" stroke="#85b84f" stroke-width="2.5" d="M47 65q13 2 24 9m-24-1q12 2 21 7m45-15q-13 2-24 9m24-1q-12 2-21 7"/>
+  </g>
+  <!-- 环境教育 -->
+  <g fill="none" stroke="#386731" stroke-linejoin="round" stroke-linecap="butt" stroke-width="2.55">
+    <path transform="translate(45.2 110.9) rotate(16.7) scale(0.875) translate(-12 -12)" d="M2 4H9M2 11H8M5.5 4V19M1 20L9 18M10 4H23M18 4Q16 11 9 16M16 9V23M19 11L23 17"/>
+    <path transform="translate(68.4 117.2) rotate(5.6) scale(0.875) translate(-12 -12)" d="M1 8H8M4 2V18M1 20L8 17M15 1V4M9 4H22M11 4L12 7M20 4L19 7M8 7H23M10 10H21V16H10ZM10 13H21M13 16Q13 21 7 23M18 16V21Q18 22 19 22H21Q23 22 23 19"/>
+    <path transform="translate(91.6 117.2) rotate(-5.6) scale(0.875) translate(-12 -12)" d="M2 5H11M7 1V9M1 9H13M12 2Q10 8 1 15M4 13H11L7.5 16V21Q7.5 22 4 22M1 18L12 16M17 1Q16 8 13 11M16 6H23M21 6Q20 17 12 23M15 9Q16 17 23 22"/>
+    <path transform="translate(114.8 110.9) rotate(-16.7) scale(0.875) translate(-12 -12)" d="M11 1L13 4M1 4H23M10 4L5 9L19 8M16 6L21 10M5 23V12H19V21Q19 23 15 22M6 15.4H19M6 18.8H19"/>
+  </g>
+  <path fill="#efac35" d="m80 131 1.9 3.9 4.4.6-3.2 3 .8 4.4-3.9-2.1-3.9 2.1.8-4.4-3.2-3 4.4-.6Z"/>
+  <path fill="#386731" d="M70 136q-12-1-24-9 10 9 24 12Zm20 0q12-1 24-9-10 9-24 12Z"/>
+</svg>
